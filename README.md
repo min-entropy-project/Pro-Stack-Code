@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next.js 第三方登入完整教學 - 範例程式碼
 
-## Getting Started
+這個 repository 包含了「第三方登入完整教學」的所有範例程式碼。每個分支對應一個教學章節，讓您可以輕鬆學習和實作。
 
-First, run the development server:
+## 如何使用
+
+### 方法 1: Clone 特定分支
+
+直接 clone 您想要學習的章節：
 
 ```bash
+# 例如：clone OAuth 概念示範
+git clone -b oauth-concepts https://github.com/min-entropy-project/Pro-Stack-Code.git
+cd Pro-Stack-Code
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 方法 2: 切換分支學習
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Clone 整個 repository 然後切換分支：
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/min-entropy-project/Pro-Stack-Code.git
+cd Pro-Stack-Code
+git checkout oauth-concepts  # 切換到想要學習的章節
+npm install
+npm run dev
+```
 
-## Learn More
+## 教學章節與分支對照
 
-To learn more about Next.js, take a look at the following resources:
+| 章節 | 分支名稱 | 說明 |
+|------|---------|------|
+| 基礎專案 | `main` | 基本的 Next.js 專案架構 |
+| OAuth 2.0 概念 | `oauth-concepts` | OAuth 2.0 流程示範 |
+| 環境準備 | `environment-setup` | 完整的環境設定 |
+| NextAuth 設定 | `nextauth-setup` | NextAuth.js 基礎配置 |
+| Google 登入 | `google-login` | Google OAuth 整合 |
+| GitHub 登入 | `github-login` | GitHub OAuth 整合 |
+| Facebook 登入 | `facebook-login` | Facebook Login 整合 |
+| LINE 登入 | `line-login` | LINE Login 整合（含自訂 provider） |
+| 登入頁面 | `login-page` | 完整美觀的登入頁面 |
+| 進階功能 | `advanced` | 頁面保護、資料庫整合 |
+| 疑難排解 | `troubleshooting` | 常見問題解決方案 |
+| 最佳實踐 | `best-practices` | 生產環境配置 |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 環境變數設定
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+每個分支都包含 `.env.example` 檔案，請複製並填入您的憑證：
 
-## Deploy on Vercel
+```bash
+cp .env.example .env.local
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+然後編輯 `.env.local` 填入您的 OAuth 憑證。
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 相關連結
+
+- 📖 [完整教學文檔](https://prod-stack.com/docs/third-party-login)
+- 🌐 [NextAuth.js 官方文件](https://next-auth.js.org/)
+- 💡 [OAuth 2.0 規範](https://oauth.net/2/)
+
+## 技術棧
+
+- Next.js 16
+- React 19
+- NextAuth.js (Auth.js)
+- TypeScript
+- Tailwind CSS
+- Prisma (進階章節)
+
+## 授權
+
+MIT License
+
+---
+
+由 [Pro Stack](https://prod-stack.com) 提供
