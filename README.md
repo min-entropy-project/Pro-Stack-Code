@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Next.js 第三方登入完整教學 - 範例程式碼
 
 這個 repository 包含了「第三方登入完整教學」的所有範例程式碼。每個分支對應一個教學章節，讓您可以輕鬆學習和實作。
@@ -77,3 +78,6 @@ MIT License
 ---
 
 由 [Pro Stack](https://prod-stack.com) 提供
+=======
+# Pro-Stack-Code
+>>>>>>> 61128b7dbb99baa1523bc1541dfd979b7f51759d
